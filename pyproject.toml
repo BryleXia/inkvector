@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inkvector"
+version = "0.1.0"
+description = "Extract pure black signature strokes and embed SVG with a PNG fallback in DOCX."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = [
+    "Pillow>=10.1",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "contourpy>=1.1",
+    "lxml>=4.9",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "python-docx>=1.1"]
+
+[project.scripts]
+inkvector = "inkvector.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-ra --strict-markers"
+
+[tool.ruff]
+line-length = 96

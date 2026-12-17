@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.work/
+build/
+dist/
+.coverage
+# Only the deterministic preview is published.
+*.[Pp][Nn][Gg]
+!docs/demo.png
+*.[Ss][Vv][Gg]
+*.[Jj][Pp][Gg]
+*.[Jj][Pp][Ee][Gg]
+*.webp
+*.heic
+*.[Dd][Oo][Cc][Xx]
+*.pdf
+*.log
+.env
